@@ -7,8 +7,6 @@ Portfólio pessoal desenvolvido como projeto final da disciplina de Desenvolvime
 - **GitHub Pages:** [Acessar o portfólio](https://dev-caike.github.io/dev-web-2026/Caike%20Ribeiro/Projeto%20Final/)
 - **Repositório:** [Dev-Caike/dev-web-2026](https://github.com/Dev-Caike/dev-web-2026)
 
-> O endereço do GitHub Pages depende da publicação e da ativação do Pages no repositório. No momento, o site ainda não está publicado nesse endereço.
-
 ## Sobre o site
 
 O portfólio é uma página responsiva com apresentação pessoal, seção “Sobre Mim”, projetos, tecnologias e formulário de contato. O visual usa uma paleta lilás personalizada e componentes do Bootstrap.
