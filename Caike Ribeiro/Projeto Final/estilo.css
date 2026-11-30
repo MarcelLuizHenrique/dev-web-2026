@@ -5,7 +5,7 @@
 
 /* ─── VARIÁVEIS DE COR (tema lilás) ─────────────────────────────── */
 :root {
-  --cor-primaria:   #7052b5;
+  --cor-primaria:   #c2a817;
   --cor-secundaria: #a68ad5;
 
   --fundo:           #fff9ff;
@@ -16,15 +16,18 @@
   --texto:       #30263a;
   --texto-suave: #665b70;
 
-  --bs-primary: #7052b5;
+  --bs-primary: #ddc01b;
   --bs-primary-rgb: 112, 82, 181;
-  --bs-secondary: #665b70;
+  --bs-secondary: #c29c1f;
   --bs-secondary-rgb: 102, 91, 112;
   --bs-body-color: var(--texto);
   --bs-body-bg: var(--fundo);
   --bs-border-color: var(--borda);
 }
-
+.text-primary {
+  --bs-text-opacity: 1;
+  color: rgba(var(--bs-primary-rgb),var(--bs-text-opacity)) !important;
+}
 /* ─── BASE ──────────────────────────────────────────────────────── */
 html { scroll-behavior: smooth; }
 
