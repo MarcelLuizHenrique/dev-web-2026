@@ -3,18 +3,26 @@
    Só o que o Bootstrap não consegue fazer sozinho.
    ══════════════════════════════════════════════════════════════════ */
 
-/* ─── VARIÁVEIS DE COR (tema dark customizado) ──────────────────── */
+/* ─── VARIÁVEIS DE COR (tema lilás) ─────────────────────────────── */
 :root {
-  --cor-primaria:   #6c63ff;
-  --cor-secundaria: #ff6584;
+  --cor-primaria:   #7052b5;
+  --cor-secundaria: #a68ad5;
 
-  --fundo:           #0f0f1a;
-  --superficie:      #1a1a2e;
-  --superficie-alta: #22223a;
-  --borda:           #2e2e4e;
+  --fundo:           #fff9ff;
+  --superficie:      #f2eaf6;
+  --superficie-alta: #fffaff;
+  --borda:           #d9cde0;
 
-  --texto:       #e8e8f0;
-  --texto-suave: #9090b8;
+  --texto:       #30263a;
+  --texto-suave: #665b70;
+
+  --bs-primary: #7052b5;
+  --bs-primary-rgb: 112, 82, 181;
+  --bs-secondary: #665b70;
+  --bs-secondary-rgb: 102, 91, 112;
+  --bs-body-color: var(--texto);
+  --bs-body-bg: var(--fundo);
+  --bs-border-color: var(--borda);
 }
 
 /* ─── BASE ──────────────────────────────────────────────────────── */
@@ -26,6 +34,24 @@ body {
 }
 
 a { text-decoration: none; color: inherit; }
+
+.btn-primary {
+  --bs-btn-bg: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-bg: #5e429e;
+  --bs-btn-hover-border-color: #5e429e;
+  --bs-btn-active-bg: #563d91;
+  --bs-btn-active-border-color: #563d91;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--cor-primaria);
+  --bs-btn-border-color: var(--cor-primaria);
+  --bs-btn-hover-bg: var(--cor-primaria);
+  --bs-btn-hover-border-color: var(--cor-primaria);
+  --bs-btn-active-bg: #563d91;
+  --bs-btn-active-border-color: #563d91;
+}
 
 /* ─── CLASSES DE FUNDO (substitui style="background-color:...") ─── */
 .bg-fundo      { background-color: var(--fundo) !important; }
@@ -56,7 +82,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── NAVBAR ────────────────────────────────────────────────────── */
 .navbar-portfolio {
-  background-color: rgba(15, 15, 26, 0.95) !important;
+  background-color: rgba(255, 249, 255, 0.96) !important;
   border-bottom: 1px solid var(--borda);
 }
 
@@ -120,4 +146,4 @@ a { text-decoration: none; color: inherit; }
 }
 
 /* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
-.campo-invalido { border-color: var(--cor-secundaria) !important; }
+.campo-invalido { border-color: #dc3545 !important; }
