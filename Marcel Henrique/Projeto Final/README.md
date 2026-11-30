@@ -1,4 +1,4 @@
-Portfólio Pessoal - Marcel Henrique
+Projeto Final - Marcel Henrique
 Projeto final da disciplina de Desenvolvimento de Interfaces.
 
 Tecnologias utilizadas
@@ -10,11 +10,16 @@ Funcionalidades
 Layout responsivo
 Formulário com validação
 Integração com WhatsApp
+Integração com E-mail
 Redes sociais
 Portfólio de projetos
-Projetos
+Projetos apresentados
 Interestelar
 Star Trek Discovery
 Portfólio Pessoal
+
+GitHub Pages
+(https://marcelluizhenrique.github.io/portf-lio-pessoal/)
+
 Autor
 Marcel Henrique
