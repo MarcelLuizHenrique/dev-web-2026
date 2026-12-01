@@ -177,3 +177,57 @@ a { text-decoration: none; color: inherit; }
 /* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
 .campo-invalido { border-color: var(--cor-erro) !important; }
 .campo-invalido:focus { box-shadow: 0 0 0 0.2rem rgba(255, 107, 107, 0.25); }
+
+/* ─── ÍCONES DAS REDES SOCIAIS ───────────────────────── */
+.redes { display: flex; gap: 14px; }
+
+.rede {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--superficie-alta);
+  border: 1px solid var(--borda);
+  color: var(--texto-suave);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.rede i { position: relative; z-index: 1; }
+
+/* círculo colorido que cresce de dentro para fora */
+.rede::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.35s ease;
+}
+
+.rede:hover,
+.rede:focus-visible {
+  color: #fff;
+  border-color: transparent;
+  transform: translateY(-6px) rotate(-8deg);
+}
+
+.rede:hover::before,
+.rede:focus-visible::before { transform: scale(1); }
+
+/* cor de cada rede */
+.rede.github::before    { background: #484f58; }
+.rede.linkedin::before  { background: #0a66c2; }
+.rede.instagram::before { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+.rede.email::before     { background: var(--cor-primaria); }
+
+/* respeita quem desativa animações no sistema */
+@media (prefers-reduced-motion: reduce) {
+  .rede, .rede::before { transition: none; }
+  .rede:hover, .rede:focus-visible { transform: none; }
+}
