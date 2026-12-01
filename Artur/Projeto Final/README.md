@@ -107,7 +107,7 @@ as bibliotecas externas utilizadas pelo site.
 
 ## Melhorias futuras
 
-- Adicionar fotografias reais do Palio.
+- Acompanhar a evolução das personalizações do Palio.
 - Aprimorar as interfaces dos projetos.
 - Adicionar novos projetos ao portfólio.
 
@@ -148,3 +148,10 @@ e pode ser acessado pelo seguinte endereço:
 Os testes confirmaram o funcionamento dos recursos
 verificados e a adaptação da interface às telas
 simuladas de dispositivos móveis.
+
+## Atualização do Garage Palio - 01/12/2026
+
+- Inclusão de quatro fotografias reais do veículo.
+- Galeria com vistas dianteira, lateral, traseira e interior.
+- Correção da cor do veículo para vermelho.
+- Organização responsiva das fotografias com Bootstrap.
