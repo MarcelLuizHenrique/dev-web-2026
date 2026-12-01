@@ -305,7 +305,7 @@ a {
   border-radius: 1rem;
 }
 
-/* Gradiente neon (#ff00c8 e cyan) centralizado atrás do conteúdo */
+/* Gradiente em tons de azul (#0b3a8c, #2f81f7 e #38bdf8) centralizado atrás do conteúdo */
 .card-borda-animada::before {
   content: '';
   position: absolute;
@@ -313,7 +313,7 @@ a {
   left: 50%;
   width: 220%;
   aspect-ratio: 1 / 1;
-  background: linear-gradient(90deg, #ff00c8 35%, cyan 65%);
+  background: linear-gradient(90deg, #0b3a8c 30%, #2f81f7 50%, #38bdf8 70%);
   transform: translate(-50%, -50%) rotate(0deg);
   animation: girar-borda 3s linear infinite;
   z-index: 0;
