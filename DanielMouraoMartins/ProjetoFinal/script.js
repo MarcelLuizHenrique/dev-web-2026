@@ -1,7 +1,7 @@
 /* ── CONFIGURAÇÃO ── edite só estas duas linhas ── */
 // WhatsApp: só números, no formato 55 + DDD + número (ex.: 5561 9XXXX XXXX, sem espaços)
-const WHATSAPP = "556192003-9673";
-const EMAIL    = "martinsdm08@gmail.com";
+const WHATSAPP = "5561920039673";
+const EMAIL = "martinsdm08@gmail.com";
 
 
 /* ── FUNÇÕES AUXILIARES ── */
@@ -28,9 +28,9 @@ function mostrarErro(campo) {
 
 /* ── VALIDAÇÃO ── */
 function validar() {
-  var nome     = pegar('campo-nome').value.trim();
-  var email    = pegar('campo-email').value.trim();
-  var assunto  = pegar('campo-assunto').value.trim();
+  var nome = pegar('campo-nome').value.trim();
+  var email = pegar('campo-email').value.trim();
+  var assunto = pegar('campo-assunto').value.trim();
   var mensagem = pegar('campo-mensagem').value.trim();
 
   limparErros();
@@ -70,12 +70,12 @@ function validar() {
 
 
 /* ── ENVIO PELO WHATSAPP ── */
-pegar('btn-whatsapp').addEventListener('click', function() {
+pegar('btn-whatsapp').addEventListener('click', function () {
   if (!validar()) return;
 
-  var nome     = pegar('campo-nome').value.trim();
-  var email    = pegar('campo-email').value.trim();
-  var assunto  = pegar('campo-assunto').value.trim();
+  var nome = pegar('campo-nome').value.trim();
+  var email = pegar('campo-email').value.trim();
+  var assunto = pegar('campo-assunto').value.trim();
   var mensagem = pegar('campo-mensagem').value.trim();
 
   var texto = 'Olá! Meu nome é ' + nome + '.\n\nAssunto: ' + assunto + '\n\n' + mensagem + '\n\nRetorno: ' + email;
@@ -86,12 +86,12 @@ pegar('btn-whatsapp').addEventListener('click', function() {
 
 
 /* ── ENVIO POR E-MAIL ── */
-pegar('btn-email').addEventListener('click', function() {
+pegar('btn-email').addEventListener('click', function () {
   if (!validar()) return;
 
-  var nome     = pegar('campo-nome').value.trim();
-  var email    = pegar('campo-email').value.trim();
-  var assunto  = pegar('campo-assunto').value.trim();
+  var nome = pegar('campo-nome').value.trim();
+  var email = pegar('campo-email').value.trim();
+  var assunto = pegar('campo-assunto').value.trim();
   var mensagem = pegar('campo-mensagem').value.trim();
 
   var corpo = 'Olá!\n\nMeu nome é ' + nome + ' (' + email + ').\n\n' + mensagem;
@@ -101,8 +101,8 @@ pegar('btn-email').addEventListener('click', function() {
 
 
 /* ── FECHAR MENU MOBILE AO CLICAR NUM LINK ── */
-document.querySelectorAll('#menu .nav-link').forEach(function(link) {
-  link.addEventListener('click', function() {
+document.querySelectorAll('#menu .nav-link').forEach(function (link) {
+  link.addEventListener('click', function () {
     var instancia = bootstrap.Collapse.getInstance(pegar('menu'));
     if (instancia) instancia.hide();
   });
