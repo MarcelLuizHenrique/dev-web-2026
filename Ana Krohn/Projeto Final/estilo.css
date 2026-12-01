@@ -5,16 +5,16 @@
 
 /* ─── VARIÁVEIS DE COR (tema dark customizado) ──────────────────── */
 :root {
-  --cor-primaria:   #6c63ff;
+  --cor-primaria:   #cda494;
   --cor-secundaria: #ff6584;
 
-  --fundo:           #0f0f1a;
-  --superficie:      #1a1a2e;
-  --superficie-alta: #22223a;
-  --borda:           #2e2e4e;
+  --fundo:           #130a07;
+  --superficie:      #090504;
+  --superficie-alta: #271c18;
+  --borda:           #cda494;
 
-  --texto:       #e8e8f0;
-  --texto-suave: #9090b8;
+  --texto:       #dc6980;
+  --texto-suave: #cda494;
 }
 
 /* ─── BASE ──────────────────────────────────────────────────────── */
@@ -23,6 +23,10 @@ html { scroll-behavior: smooth; }
 body {
   background-color: var(--fundo);
   color: var(--texto);
+}
+
+.bi {
+  color: var(--cor-primaria);
 }
 
 a { text-decoration: none; color: inherit; }
@@ -56,10 +60,13 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── NAVBAR ────────────────────────────────────────────────────── */
 .navbar-portfolio {
-  background-color: rgba(15, 15, 26, 0.95) !important;
+  background-color: #090504 !important;
   border-bottom: 1px solid var(--borda);
 }
 
+.navbar-brand:hover {
+  color: var(--cor-primaria) !important;
+}
 /* ─── HERO ──────────────────────────────────────────────────────── */
 .hero {
   min-height: 100vh;

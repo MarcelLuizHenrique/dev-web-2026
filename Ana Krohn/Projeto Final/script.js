@@ -1,6 +1,6 @@
 /* ── CONFIGURAÇÃO ── edite só estas duas linhas ── */
-const WHATSAPP = "5511999999999";
-const EMAIL    = "seuemail@email.com";
+const WHATSAPP = "5561998051640";
+const EMAIL    = "aanakrohn@gmail.com";
 
 
 /* ── VALIDAÇÃO ── */
