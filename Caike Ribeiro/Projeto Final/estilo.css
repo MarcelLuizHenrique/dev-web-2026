@@ -3,36 +3,39 @@
    Só o que o Bootstrap não consegue fazer sozinho.
    ══════════════════════════════════════════════════════════════════ */
 
-/* ─── VARIÁVEIS DE COR (tema lilás) ─────────────────────────────── */
+/* ─── VARIÁVEIS DE COR (tema âmbar quente) ──────────────────────── */
 :root {
-  --cor-primaria:   #c2a817;
-  --cor-secundaria: #a68ad5;
+  --cor-primaria:   #d97706;
+  --cor-secundaria: #dc5f45;
 
-  --fundo:           #fff9ff;
-  --superficie:      #f2eaf6;
-  --superficie-alta: #fffaff;
-  --borda:           #d9cde0;
+  --fundo:           #fffaf3;
+  --superficie:      #f7eddf;
+  --superficie-alta: #fffdf8;
+  --borda:           #e8d8bf;
 
-  --texto:       #30263a;
-  --texto-suave: #665b70;
+  --texto:       #3f3428;
+  --texto-suave: #7a6b5b;
 
-  --bs-primary: #ddc01b;
-  --bs-primary-rgb: 112, 82, 181;
-  --bs-secondary: #c29c1f;
-  --bs-secondary-rgb: 102, 91, 112;
+  --bs-primary: #d97706;
+  --bs-primary-rgb: 217, 119, 6;
+  --bs-secondary: #7a6b5b;
+  --bs-secondary-rgb: 122, 107, 91;
   --bs-body-color: var(--texto);
   --bs-body-bg: var(--fundo);
   --bs-border-color: var(--borda);
 }
+
 .text-primary {
   --bs-text-opacity: 1;
-  color: rgba(var(--bs-primary-rgb),var(--bs-text-opacity)) !important;
+  color: rgba(var(--bs-primary-rgb), var(--bs-text-opacity)) !important;
 }
 /* ─── BASE ──────────────────────────────────────────────────────── */
 html { scroll-behavior: smooth; }
 
 body {
-  background-color: var(--fundo);
+  background:
+    radial-gradient(circle at 85% 12%, rgba(220, 95, 69, 0.10), transparent 24rem),
+    var(--fundo);
   color: var(--texto);
 }
 
@@ -41,10 +44,10 @@ a { text-decoration: none; color: inherit; }
 .btn-primary {
   --bs-btn-bg: var(--cor-primaria);
   --bs-btn-border-color: var(--cor-primaria);
-  --bs-btn-hover-bg: #5e429e;
-  --bs-btn-hover-border-color: #5e429e;
-  --bs-btn-active-bg: #563d91;
-  --bs-btn-active-border-color: #563d91;
+  --bs-btn-hover-bg: #b45309;
+  --bs-btn-hover-border-color: #b45309;
+  --bs-btn-active-bg: #92400e;
+  --bs-btn-active-border-color: #92400e;
 }
 
 .btn-outline-primary {
@@ -52,8 +55,8 @@ a { text-decoration: none; color: inherit; }
   --bs-btn-border-color: var(--cor-primaria);
   --bs-btn-hover-bg: var(--cor-primaria);
   --bs-btn-hover-border-color: var(--cor-primaria);
-  --bs-btn-active-bg: #563d91;
-  --bs-btn-active-border-color: #563d91;
+  --bs-btn-active-bg: #92400e;
+  --bs-btn-active-border-color: #92400e;
 }
 
 /* ─── CLASSES DE FUNDO (substitui style="background-color:...") ─── */
@@ -85,8 +88,9 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── NAVBAR ────────────────────────────────────────────────────── */
 .navbar-portfolio {
-  background-color: rgba(255, 249, 255, 0.96) !important;
+  background-color: rgba(255, 255, 255, 0.96) !important;
   border-bottom: 1px solid var(--borda);
+  backdrop-filter: blur(12px);
 }
 
 /* ─── HERO ──────────────────────────────────────────────────────── */
