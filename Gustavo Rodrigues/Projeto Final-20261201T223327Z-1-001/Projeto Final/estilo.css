@@ -5,15 +5,15 @@
 
 /* ─── VARIÁVEIS DE COR (tema dark customizado) ──────────────────── */
 :root {
-  --cor-primaria:   #6c63ff;
-  --cor-secundaria: #ff6584;
+  --cor-primaria:   #efd777;
+  --cor-secundaria: #f8f8f8;
 
-  --fundo:           #0f0f1a;
+  --fundo:           #2b2b2f;
   --superficie:      #1a1a2e;
   --superficie-alta: #22223a;
   --borda:           #2e2e4e;
 
-  --texto:       #e8e8f0;
+  --texto:       #f7f7f7;
   --texto-suave: #9090b8;
 }
 
@@ -121,3 +121,38 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── CAMPO INVÁLIDO ────────────────────────────────────────────── */
 .campo-invalido { border-color: var(--cor-secundaria) !important; }
+
+/* ─── TROCA O AZUL DO BOOTSTRAP PELO DOURADO ────────────────────── */
+:root {
+  --bs-primary: #efd777;
+  --bs-primary-rgb: 239, 215, 119;
+  --bs-link-color: #efd777;
+  --bs-link-color-rgb: 239, 215, 119;
+  --bs-link-hover-color: #d9bf55;
+  --bs-link-hover-color-rgb: 217, 191, 85;
+}
+
+.btn-primary {
+  --bs-btn-color: #1a1a2e;
+  --bs-btn-bg: #efd777;
+  --bs-btn-border-color: #efd777;
+  --bs-btn-hover-color: #1a1a2e;
+  --bs-btn-hover-bg: #d9bf55;
+  --bs-btn-hover-border-color: #d9bf55;
+  --bs-btn-active-color: #1a1a2e;
+  --bs-btn-active-bg: #c9ae45;
+  --bs-btn-active-border-color: #c9ae45;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #efd777;
+  --bs-btn-border-color: #efd777;
+  --bs-btn-hover-color: #1a1a2e;
+  --bs-btn-hover-bg: #efd777;
+  --bs-btn-hover-border-color: #efd777;
+  --bs-btn-active-color: #1a1a2e;
+  --bs-btn-active-bg: #efd777;
+  --bs-btn-active-border-color: #efd777;
+}
+
+.text-bg-primary { color: #1a1a2e !important; }
