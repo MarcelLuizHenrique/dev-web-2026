@@ -4,7 +4,7 @@ Projeto Final da disciplina de Desenvolvimento Web (2026): um portfólio pessoal
 
 ## 🔗 Site publicado (GitHub Pages)
 
-**https://pedrowallans.github.io/dev-web-2026/**
+**https://pedrowallans.github.io/dev-web-2026/pedrowallans/Projeto%20Final/**
 
 ## O que foi feito
 
